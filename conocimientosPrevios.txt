@@ -1,1 +1,2 @@
 Frontend clásico (jQuery, CSS/Sass, comportamiento UI).
+WordPress avanzado (plugins, bases de datos, flujos STG/Prod).
