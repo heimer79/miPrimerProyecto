@@ -2,3 +2,4 @@ Objetivos del máster
 
 - Uso de Git como sistema de control de versiones
 - Desarrollo frontend con Angular
+- Integración backend con Node/Express
